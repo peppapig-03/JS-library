@@ -16,7 +16,10 @@ body{
     color:orange;
     font-size:20px;
     margin:10px;
-    padding:10px
+    padding:10px;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows:1fr 1fr;
 }
 .buttonBg{
     background-color:rgb(109, 6, 6);
@@ -36,7 +39,7 @@ body{
     font-size:20px;
     box-shadow: 2px 2px 1px 1px black;
 }
-.newBook:hover{
+.deleteBookButton:hover, .changeReadStatus:hover, .newBook:hover{
     box-shadow: inset 0px 0px 2px black;
     text-decoration: underline;
 }
@@ -78,4 +81,16 @@ select, input, label{
 }
 label{
     color:purple
+}
+.deleteBookButton, .changeReadStatus{
+    color:black;
+    background-color:orange;
+    align-self:center;
+    margin-top:10px;
+    width:80%;
+    aspect-ratio:2;
+    font-size:20px;
+}
+.bookInfo{
+    grid-column:1/3;
 }
